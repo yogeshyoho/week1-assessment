@@ -1,0 +1,11 @@
+emp_id,name,department,city,salary,experience
+1001,Arun,Sales,Chennai,30000.0,2
+1002,Priya,HR,Chennai,45000.0,3
+1003,Rahul,IT,Bangalore,60000.0,5
+1004,Divya,IT,Chennai,,6
+1005,Karthik,Finance,Mumbai,90000.0,8
+1006,Meena,Sales,Bangalore,52000.0,4
+1007,Suresh,IT,Chennai,68000.0,7
+1008,Anitha,HR,Mumbai,,2
+1009,Vijay,Finance,Chennai,55000.0,5
+1001,Arun,Sales,Chennai,30000.0,2
